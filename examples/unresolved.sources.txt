@@ -1,0 +1,1 @@
+4) [Obsidian syntax guide](https://obsidian.md/help/syntax)

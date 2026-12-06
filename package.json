@@ -1,0 +1,11 @@
+{
+  "name": "ai-citations-to-obsidian",
+  "version": "1.0.0",
+  "description": "Turn AI citation markers and source lists into Obsidian footnotes or callouts.",
+  "type": "module",
+  "exports": "./index.mjs",
+  "bin": { "ai-citations-to-obsidian": "./bin/cli.mjs" },
+  "scripts": { "test": "node test.mjs" },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
